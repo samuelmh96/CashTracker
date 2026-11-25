@@ -12,9 +12,7 @@
             <input id="name" type="text" placeholder="Tu Nombre" class="w-full border border-gray-300 p-3 rounded-lg"
                 name="name" value="{{ old('name') }}" />
 
-            @error('name')
-                <p class="text-red-500 text-sm">{{ $message }}</p>
-            @enderror
+            <x-input-error field="name" />
         </div>
 
 
@@ -23,9 +21,7 @@
 
             <input id="email" type="email" placeholder="Email de Registro"
                 class="w-full border border-gray-300 p-3 rounded-lg" name="email" value="{{ old('email') }}" />
-            @error('email')
-                <p class="text-red-500 text-sm">{{ $message }}</p>
-            @enderror
+            <x-input-error field="email" />
 
         </div>
 
@@ -34,9 +30,7 @@
 
             <input type="password" placeholder="Password de Registro" class="w-full border border-gray-300 p-3 rounded-lg"
                 name="password" />
-            @error('password')
-                <p class="text-red-500 text-sm">{{ $message }}</p>
-            @enderror
+            <x-input-error field="password" />
         </div>
 
 
@@ -45,12 +39,10 @@
 
             <input type="password" placeholder="Password de Registro" class="w-full border border-gray-300 p-3 rounded-lg"
                 name="password_confirmation" />
-            @error('password_confirmation')
-                <p class="text-red-500 text-sm">{{ $message }}</p>
-            @enderror
+            <x-input-error field="password_confirmation" />
         </div>
 
         <input type="submit" value='Registrarme'
-            class="bg-purple-950 hover:bg-purple-800 w-full p-3 rounded-lg text-white font-bold  text-xl cursor-pointer" />
+            class="bg-green-950 hover:bg-green-800 w-full p-3 rounded-lg text-white font-bold  text-xl cursor-pointer" />
     </form>
 @endsection
